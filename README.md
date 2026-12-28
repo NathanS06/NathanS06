@@ -1,6 +1,6 @@
 ## Hi, I'm Nathan 👋
 
-Economics student at the **University of St.Gallen (HSG)**, currently completing the **Certificate in Data Science Fundamentals**. In my Bachelor I got the chance to work on some interesting projects especially in the additional Data Science Fundamentals course. 
+Economics student at the **University of St.Gallen (HSG)**, currently completing the **Certificate in Data Science Fundamentals**. In my Bachelor I got the chance to work on some interesting projects as you can see below.
 ### Projects
 | Project | What it shows | Tools |
 |---|---|---|
