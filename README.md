@@ -12,4 +12,4 @@ Economics student at the **University of St.Gallen (HSG)**, currently completing
 ### Interests
 Economics and economic policy · data science · music production and drums
 
-📫 [nat.steiner@bluewin.ch](mailto:nat.steiner@bluewin.ch)
+📫 [nathan.steiner@student.unisg.ch](mailto:nathan.steiner@student.unisg.ch)
